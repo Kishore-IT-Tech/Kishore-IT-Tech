@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Kishore S 👋
 
-<!--
-**Kishore-IT-Tech/Kishore-IT-Tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Python / Full Stack Developer | Django | REST APIs | MySQL | LLM API Integration
 
-Here are some ideas to get you started:
+B.Tech Information Technology (2022–2026), Sathyabama Institute of Science and Technology, Chennai. Based in Bengaluru, open to relocate.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured Projects
+- 🏥 **Hospital Management System** — Python, Django, MySQL, role-based Admin/Doctor/Patient access
+- 🚑 **Smart Accident Voice Assistant** — Python, Groq LLM API, speech recognition (final-year project)
+- 🌐 **Portfolio** — https://kishore-it-tech.github.io/
+- 🐍 **Python Mini Projects** — expense tracker, password generator, to-do CLI
+
+## Skills
+Python · Java · C/C++ · Django · REST APIs · React.js · JavaScript · HTML5 · CSS3 · MySQL · Git/GitHub · Linux (RHCSA)
+
+## Experience
+- Machine Learning Intern — SISTECHWORK Pvt Ltd
+- Python Full Stack Developer Trainee — SLA Academy
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/kishore-it/
+- Portfolio: https://kishore-it-tech.github.io/
