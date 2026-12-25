@@ -46,7 +46,7 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kishore-IT-Tech&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Kishore-IT-Tech&theme=tokyonight&hide_border=true"/>
+<img src="https://streak-stats.demolab.com?user=Kishore-IT-Tech&theme=tokyonight&hide_border=true"/>
 </p>
 
 ## Certifications
